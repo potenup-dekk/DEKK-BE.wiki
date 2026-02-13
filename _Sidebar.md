@@ -109,6 +109,7 @@
 </ul>
 </details>
 
+<details>
 <summary>테스트 결과 리포트</summary>
 <ul>
   <li><a href="https://github.com/">[2026.02.03]_대표제목_QA담당자 </a></li>
