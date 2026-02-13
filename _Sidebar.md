@@ -94,6 +94,7 @@
 </details>
 
 ## QA
+<details>
 <summary>테스트 커버리지 목표</summary>
 <ul>
   <li><a href="https://github.com/">Unit Test </a></li>
