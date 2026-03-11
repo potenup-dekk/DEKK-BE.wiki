@@ -1,4 +1,4 @@
-# {team-name}
+# Dekk
 
 ## 0. Project Onboarding
 <details>
