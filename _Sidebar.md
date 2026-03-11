@@ -1,4 +1,4 @@
-# Dekk
+# DEKK (👗 코디 탐색을 빠르고 즐겁게 DEKK!)
 
 ## 0. Project Onboarding
 <details>
