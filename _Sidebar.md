@@ -151,8 +151,7 @@
 <summary>Week 1</summary>
 <ul>
   <li><a href="https://github.com/">목표</a></li>
-  <li><a href="https://github.com/potenup-dekk/DEKK-BE/wiki/Week-01-:-%ED%9A%8C%EA%B3%A0">week01-회고</a></li>
-  <li><a href="https://github.com/potenup-dekk/DEKK-BE/wiki/Week-02-:-%ED%9A%8C%EA%B3%A0">week02-회고</a></li>
+  <li><a href="https://github.com/potenup-dekk/DEKK-BE/wiki/Week-01-:-%ED%9A%8C%EA%B3%A0">회고</a></li>
 </ul>
 </details>
 
@@ -160,6 +159,7 @@
 <summary>Week 2</summary>
 <ul>
   <li><a href="https://github.com/">목표</a></li>
+  <li><a href="https://github.com/potenup-dekk/DEKK-BE/wiki/Week-02-:-%ED%9A%8C%EA%B3%A0">회고</a></li>
 </ul>
 </details>
 
