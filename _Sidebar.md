@@ -175,6 +175,7 @@
 <summary>Week 4</summary>
 <ul>
   <li><a href="https://github.com/">목표</a></li>
+  <li><a href="https://github.com/potenup-dekk/DEKK-BE/wiki/Week-04-:-%ED%9A%8C%EA%B3%A0">회고</a></li>
 </ul>
 </details>
 
